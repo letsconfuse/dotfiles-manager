@@ -3,7 +3,6 @@
 > **One tool to track, symlink, sync, and restore your dotfiles across every machine.**  
 > Built with Python. No YAML config files. No bloat. Just works.
 
-[![CI](https://github.com/letsconfuse/dotfiles-manager/actions/workflows/ci.yml/badge.svg)](https://github.com/letsconfuse/dotfiles-manager/actions)
 [![Python 3.8+](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
