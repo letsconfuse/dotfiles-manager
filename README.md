@@ -156,11 +156,13 @@ dotfiles --repo ~/my-configs status
 ```bash
 git clone https://github.com/letsconfuse/dotfiles-manager
 cd dotfiles-manager
+
+# Install dependencies and package in editable mode
+pip install -r requirements.txt
 pip install -e .
-pip install pytest
 
 # Run tests
-pytest tests/ -v
+pytest
 ```
 
 ---
